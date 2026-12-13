@@ -17,25 +17,6 @@ const GOLD = "#c8a866";
 
 const packages = [
   {
-    name: "Paket Silver",
-    price: "Rp 14 jt",
-    bg: "#1f1412",
-    img: "silver.jpg",
-    groups: [
-      ["Dekorasi", [
-        "Pelaminan maks 6 m", "Taman pelaminan artifisial", "Standing flower 2", "Meja akad + kursi akad",
-        "Gate pintu masuk", "Standing foto 1", "Meja tamu", "Lighting dekorasi standar",
-      ]],
-      ["Tenda & perlengkapan", [
-        "Tenda 8 unit (2 unit party / hias)", "Kain backdrop sesuai jumlah unit", "Kursi 100 pcs + cover",
-        "Panggung pelaminan",
-      ]],
-      ["Alat catering", [
-        "Meja prasmanan + 1 set bowl", "Meja pondokan 1 set", "Piring, sendok, garpu 100 pcs",
-      ]],
-    ],
-  },
-  {
     name: "Paket Gold",
     price: "Rp 20 jt",
     bg: "#0e192d",
